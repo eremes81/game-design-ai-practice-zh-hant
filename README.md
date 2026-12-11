@@ -2,6 +2,8 @@
 
 > 沒有一個數字是編造的 —— 一份歷時六個月的實戰手冊：Claude Code、提示詞、驗證與製作記憶
 
+🧰 想馬上試試本書搭建的記憶、鉤子與復盤結構 → [harness-starter-kit](https://github.com/eremes81/harness-starter-kit)
+
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![Korean Original](https://img.shields.io/badge/原書-%ED%95%9C%EA%B5%AD%EC%96%B4%ED%8C%90%20(Korean)-blue.svg)](https://github.com/eremes81/game-design-ai-practice)
 [![Amazon Kindle (EN)](https://img.shields.io/badge/Amazon%20Kindle-%249.99-FF9900.svg)](https://www.amazon.com/dp/B0H421TWBM)
